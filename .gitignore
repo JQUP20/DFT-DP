@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# DFT计算输出
+*.gpw
+*.out
+*.log
+*.txt
+OUTCAR
+CONTCAR
+OSZICAR
+vasprun.xml
+DOSCAR
+EIGENVAL
+IBZKPT
+PCDAT
+XDATCAR
+CHG
+CHGCAR
+WAVECAR
+PROCAR
+LOCPOT
+
+# 结构文件（可选，根据需要）
+# *.vasp
+# *.cif
+
+# 结果文件
+results/*.dat
+results/*.png
+results/*.pdf
+
+# VASP计算目录
+vasp_scf/
+vasp_bands/
+vasp_*/OUTCAR
+vasp_*/CONTCAR
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 临时文件
+*.tmp
+*.bak
